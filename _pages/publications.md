@@ -10,30 +10,35 @@ permalink: /publications/
 
 ---  
 
+- Yasar A, Relekar C, Hilbe C.
+*Individual leverage in collective action.*
+**PsyArXiv**, 10.31234/b6mc3
+[💻](https://www.psyarxiv.org/preprint/b6mc3)
+
  - Pol S, Mehta H, Mambayil P, Ghafoor A, Lesigang F, Hou Y, Hilbe C.
  *LLMs struggle to simulate human belief updates in controlled environments.*
  **arXiv**, 2607.28347
-  [💻](https://arxiv.org/abs/2607.28347)
+[💻](https://arxiv.org/abs/2607.28347)
 
 - Lesigang F, Hilbe C, Glynatsi N.
 *Characterisation of reactive Nash equilibria in repeated additive games.*
 **arXiv**, 2606.27653.
- [💻](https://arxiv.org/abs/2606.27653)
+[💻](https://arxiv.org/abs/2606.27653)
 
 - Lie-Panis J, Hilbe C.
 *Investing in cooperation.*
 **PsyArXiv**, 27tc4.
- [💻](https://osf.io/27tc4)
+[💻](https://osf.io/27tc4)
 
 - Balabanova N, Duong H, Hilbe C.
 *Adaptive dynamics of direct reciprocity with N rounds of memory.*
 **arXiv**, 2411.09535.
- [💻](https://arxiv.org/abs/2411.09535)
+[💻](https://arxiv.org/abs/2411.09535)
 
 - Pal S, Hilbe C, Glynatsi N.
 *The co-evolution of direct, indirect and generalized reciprocity.*
 **arXiv**, 2411.03488.
- [💻](https://arxiv.org/abs/2411.03488)
+[💻](https://arxiv.org/abs/2411.03488)
 
 
 
